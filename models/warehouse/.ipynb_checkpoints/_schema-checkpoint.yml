@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: wh_calls_extension
+    description: |
+      Show extension of each master call measured in involved companies and countries,
+      plus total cost of call and total contribution from EC
+    columns:
+      - name: call_extension_id
+        description: Primary key
+        data_tests:
+          - unique
+          - not_null

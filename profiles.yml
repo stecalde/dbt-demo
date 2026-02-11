@@ -1,0 +1,15 @@
+egdr_demo_proj:
+  outputs:
+    dev:
+      type: spark
+      host: NA
+      method: session
+      poll_interval: 5
+      query_retries: 1
+      query_timeout: 200
+      schema: egdr_demo.first_poc_lkh
+      threads: 4
+      server_side_parameters:
+        "spark.remote": "sc://spark-connect-server:15002"
+        "spark.sql.defaultCatalog": "egdr_demo"
+  target: dev

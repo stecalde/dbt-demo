@@ -1,0 +1,3 @@
+models/staging/.ipynb_checkpoints/**
+models/warehouse/.ipynb_checkpoints/**
+models/marts/dg_budget/.ipynb_checkpoints/**

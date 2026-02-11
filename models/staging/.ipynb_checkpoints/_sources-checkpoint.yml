@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: first_poc
+    schema: egdr_demo.first_poc
+    tables:
+      - name: projects
+        columns:
+          - name: id
+            data_tests:
+              - unique
+              - not_null
+      - name: organisations
+        columns:
+          - name: organisationID
+            data_tests:
+              - not_null
+          - name: projectID
+            data_tests:
+              - not_null

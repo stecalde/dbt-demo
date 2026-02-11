@@ -1,0 +1,5 @@
+
+target/compiled/**
+target/run/**
+logs/
+.ipynb_checkpoints/**

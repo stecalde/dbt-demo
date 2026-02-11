@@ -1,0 +1,1 @@
+{"metadata": {"dbt_schema_version": "https://schemas.getdbt.com/dbt/catalog/v1.json", "dbt_version": "1.11.2", "generated_at": "2026-02-02T14:03:37.468735Z", "invocation_id": "f0ba4b2e-dfa0-4f75-8c78-a641d5b1cca0", "invocation_started_at": "2026-02-02T14:03:33.880154Z", "env": {}}, "nodes": {}, "sources": {}, "errors": null}
